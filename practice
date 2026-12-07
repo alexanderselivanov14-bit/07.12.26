@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Проекты студентов</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Проекты студентов</h1>
+        <p class="subtitle">
+            Учебный репозиторий для практики Git и командной работы
+        </p>
+    </header>
+
+    <main>
+        <!-- Студенты добавляют свои карточки сюда, в конец списка -->
+        <ul class="students">
+            <li class="student-card">
+                <a href="students/ivanov.html">
+                    <img src="img/ivanov.avif" alt="Фото: Иван Иванов" />
+                    <span class="name">Иван Иванов</span>
+                </a>
+            </li>
+            <li class="student-card">
+                <a href="stu"> <!-- Внимание: на фото ссылка не дописана -->
+                    <img src="img/petrova.webp" alt="Фото: Анна Петрова" />
+                    <span class="name">Анна Петрова</span>
+                </a>
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>Практика по Git: добавь свою карточку в <code>index.html</code></p>
+    </footer>
+</body>
+</html>
